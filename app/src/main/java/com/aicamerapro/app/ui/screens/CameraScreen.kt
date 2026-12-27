@@ -11,7 +11,6 @@ import androidx.camera.core.ImageCaptureException
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
-import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -308,7 +307,7 @@ fun CameraScreen(
                 )
 
                 // Floating HDR gold pill badge at top-center
-                AnimatedVisibility(
+                androidx.compose.animation.AnimatedVisibility(
                     visible = hdrEnabled,
                     enter = fadeIn(),
                     exit = fadeOut(),
@@ -416,7 +415,7 @@ fun CameraScreen(
             }
 
             // Floating Mode Menu (bottom-left)
-            AnimatedVisibility(
+            androidx.compose.animation.AnimatedVisibility(
                 visible = showModeMenu,
                 enter = fadeIn(),
                 exit = fadeOut(),
